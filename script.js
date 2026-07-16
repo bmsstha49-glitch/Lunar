@@ -96,10 +96,8 @@ let letterIndex = 0;
 
 function startLetter(){
 
-
     let box =
     document.getElementById("letterText");
-
 
 
     function type(){
@@ -112,7 +110,6 @@ function startLetter(){
             letter.charAt(letterIndex);
 
 
-
             letterIndex++;
 
 
@@ -121,8 +118,24 @@ function startLetter(){
 
         }
 
+        else{
+
+
+            document
+            .getElementById("continueBtn")
+            .style.display="inline-block";
+
+
+        }
+
 
     }
+
+
+    type();
+
+
+}
 
 
 
