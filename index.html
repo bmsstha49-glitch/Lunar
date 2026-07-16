@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Project Lunar — For Shrasta ❤️</title>
+<title>Project Lunar — Shrasta ❤️</title>
 
 <link rel="stylesheet" href="style.css">
 
@@ -15,181 +15,153 @@
 
 <body>
 
-
-<!-- Moon & Stars Background -->
-
 <div id="stars"></div>
 
 
+<!-- INTRO -->
 
-<!-- INTRO SCENE -->
+<section id="intro" class="page">
 
-<section id="intro" class="scene">
+<div class="content">
 
-
-<div class="intro-text">
-
-
-<p id="line1">
+<p class="fade one">
 Every year has one day...
 </p>
 
-
-<p id="line2">
+<p class="fade two">
 That deserves to be remembered.
 </p>
 
-
-<p id="line3">
-And this one belongs to you.
+<p class="fade three">
+And this day belongs to you.
 </p>
 
 
-
-<h1 id="name">
+<h1>
 Shrasta ❤️
 </h1>
 
 
-
-<button id="startBtn" onclick="openStory()">
-
+<button onclick="openEnvelope()">
 Begin The Surprise ✨
-
 </button>
 
 
 </div>
 
-
 </section>
 
 
 
 
 
-<!-- ENVELOPE SCENE -->
+<!-- LETTER -->
+
+<section id="letter" class="page hidden">
 
 
-<section id="envelopeScene" class="scene hidden">
+<div class="letter">
 
-
-<div class="envelope" onclick="openEnvelope()">
-
-
-
-<div class="flap"></div>
-
-
-
-<div class="paper">
-
-<p>
-A letter for you ❤️
-</p>
-
-</div>
-
-
-
-</div>
-
-
-<p class="tap">
-Tap to open 💌
-</p>
-
-
-</section>
-
-
-
-
-
-
-
-<!-- LETTER SCENE -->
-
-
-  <section id="letterScene" class="scene hidden">
-
-<div class="paper-letter">
 
 <div class="seal">
 ❤️
 </div>
 
+
 <h2>
 For You, Shrasta 🌙
 </h2>
 
-<p id="letterText"></p>
 
-<button id="continueBtn" onclick="openMemories()">
-Continue ✨
+<p id="text"></p>
+
+
+<button id="next" class="hidden" onclick="showGallery()">
+Memories 📸
 </button>
 
+
 </div>
+
 
 </section>
 
 
 
-<!-- MEMORY GALAXY -->
 
-<section id="memoryScene" class="scene hidden">
 
-<div class="memory-box">
+<!-- GALLERY -->
+
+
+<section id="gallery" class="page hidden">
+
+
+<div class="gallery-box">
+
 
 <h2>
-Our Little Moments 🌙
+Our Memories ✨
 </h2>
 
 
-<div class="gallery">
+<div class="photos">
 
-
-<div class="photo-card">
 
 <img src="assets/photos/photo1.jpg">
 
-<p>
-A moment worth remembering ✨
-</p>
-
-</div>
-
-
-
-<div class="photo-card">
-
 <img src="assets/photos/photo2.jpg">
-
-<p>
-One of my favourite memories ❤️
-</p>
-
-</div>
-
-
-
-<div class="photo-card">
 
 <img src="assets/photos/photo3.jpg">
 
-<p>
-A little piece of happiness 🌌
-</p>
 
 </div>
 
 
-</div>
+<button onclick="finale()">
+One Last Surprise 🎆
+</button>
 
 
 </div>
+
 
 </section>
+
+
+
+
+
+
+<!-- FINAL -->
+
+
+<section id="final" class="page hidden">
+
+
+<div class="content">
+
+
+<h1>
+Happy 16th Birthday
+<br>
+Shrasta ❤️
+</h1>
+
+
+<p>
+Thank you for being special.
+</p>
+
+
+<div id="hearts"></div>
+
+
+</div>
+
+
+</section>
+
+
 
 <script src="script.js"></script>
 
