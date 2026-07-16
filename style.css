@@ -325,3 +325,167 @@ body{
 
 
 .letter-box h2
+/* ==========================
+   PROJECT LUNAR - LETTER
+   ========================== */
+
+
+.paper-letter{
+
+    max-width:700px;
+
+    min-height:450px;
+
+    padding:50px 40px;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #fff8e8,
+    #f1dfbc
+    );
+
+    color:#2b2115;
+
+    border-radius:8px;
+
+
+    position:relative;
+
+
+    box-shadow:
+
+    0 0 50px rgba(255,220,150,.4);
+
+
+    animation:
+
+    letterAppear 1.5s ease;
+
+
+}
+
+
+
+.paper-letter h2{
+
+    color:#7a5420;
+
+    margin-bottom:30px;
+
+    font-size:32px;
+
+}
+
+
+
+
+.paper-letter p{
+
+    font-size:20px;
+
+    line-height:2;
+
+    white-space:pre-line;
+
+}
+
+
+
+
+.seal{
+
+    position:absolute;
+
+    top:-25px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+
+    width:60px;
+
+    height:60px;
+
+
+    background:#8b1e35;
+
+
+    border-radius:50%;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    color:white;
+
+
+    font-size:25px;
+
+
+    box-shadow:
+
+    0 0 20px rgba(139,30,53,.6);
+
+}
+
+
+
+
+
+#continueBtn{
+
+    margin-top:35px;
+
+    background:
+
+    linear-gradient(
+    45deg,
+    #8b1e35,
+    #d49a3a
+    );
+
+
+    color:white;
+
+    display:none;
+
+}
+
+
+
+
+@keyframes letterAppear{
+
+
+from{
+
+    opacity:0;
+
+    transform:
+
+    scale(.8)
+    translateY(50px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:
+
+    scale(1)
+    translateY(0);
+
+}
+
+
+}
